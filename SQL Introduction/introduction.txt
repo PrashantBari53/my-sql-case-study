@@ -1,0 +1,16 @@
+What is a Database?
+A database is like a digital filing cabinet where information is stored in an organized way so it can be easily found, managed, and updated.
+Simple Example:
+
+Imagine you have a phone book or a contact list on your phone.
+It stores names of people.
+It stores their phone numbers.
+It stores their email addresses.
+Instead of writing everything on paper, the phone book is a database that keeps all this info in one place, so when you want to call someone or email them, you can quickly find their details.
+
+| Name    | Phone Number | Email                                             |
+| ------- | ------------ | ------------------------------------------------- |
+| Ram     | 123-456-7890 | ram@example.com
+| Bob     | 987-654-3210 | bob@example.com         |
+| Shyam   | 555-666-7777 | shyam@example.com
+
